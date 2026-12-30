@@ -68,7 +68,7 @@
                 </button>
                 <a href="{{ route('dashboard') }}"
                     class="min-h-[2.75rem] !flex items-center justify-center lg:!hidden gap-2 rounded-full bg-gradient-to-b from-[#fbc047] to-[#ea9210] px-5 text-xs font-bold text-white btnShadow transition hover:brightness-105 lg:min-h-[1.8rem] motion-reduce:!transition-none sm:inline-flex lg:!px-3 lg:!text-[.6rem]">
-                    ورود به فرم ادمین
+                    ورود به فرم 
                 </a>
             </div>
            
