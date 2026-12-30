@@ -46,10 +46,14 @@
             </nav>
             <div class="order-2 flex items-center gap-4 lg:order-none">
                
-                <button data-open="booking"
+                {{-- <button data-open="booking"
                     class="min-h-[2.75rem] items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#fbc047] to-[#ea9210] px-5 text-xs font-bold text-white btnShadow transition hover:brightness-105 lg:min-h-[1.8rem] motion-reduce:!transition-none hidden sm:inline-flex lg:!px-3 lg:!text-[.6rem]">
                     <i data-lucide="calendar-check" class="h-4 w-4"></i>نوبت‌دهی آنلاین
-                </button>
+                </button> --}}
+                <a href="{{ route('dashboard') }}"
+                    class="min-h-[2.75rem] items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#fbc047] to-[#ea9210] px-5 text-xs font-bold text-white btnShadow transition hover:brightness-105 lg:min-h-[1.8rem] motion-reduce:!transition-none hidden sm:inline-flex lg:!px-3 lg:!text-[.6rem]">
+                    <i data-lucide="calendar-check" class="h-4 w-4"></i>نوبت‌دهی آنلاین
+                </a>
                 <button id="burger" aria-label="منو" aria-expanded="false" aria-controls="nav"
                     class="p-2 text-[#ee9b16] lg:hidden">
                     <i data-lucide="menu"></i>
