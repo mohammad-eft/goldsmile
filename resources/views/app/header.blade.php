@@ -36,6 +36,10 @@
             class="absolute pointer-events-none rounded-full bg-[radial-gradient(circle_at_35%_30%,#fff,#fbeedd_65%,transparent_72%)] right-12 top-64 h-12 w-12"></i>
         <header
             class="relative z-30 mx-auto flex h-[4.1rem] max-w-[64rem] items-center justify-between px-4 lg:px-[3.75rem]">
+            <button id="burger" aria-label="منو" aria-expanded="false" aria-controls="nav"
+                    class="p-2 text-[#ee9b16] lg:hidden">
+                    <i data-lucide="menu"></i>
+                </button>
             <a href="#" dir="ltr" class="order-1 flex items-center gap-2 text-[#ee9b16] lg:order-none"><img
                     src="{{ asset('image/logo.webp') }}" alt=""
                     class="[-webkit-mask-image:radial-gradient(closest-side,#000_80%,transparent)] [mask-image:radial-gradient(closest-side,#000_80%,transparent)] h-11 w-12" /><span
@@ -52,15 +56,21 @@
                 </button> --}}
                 <a href="{{ route('dashboard') }}"
                     class="min-h-[2.75rem] items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#fbc047] to-[#ea9210] px-5 text-xs font-bold text-white btnShadow transition hover:brightness-105 lg:min-h-[1.8rem] motion-reduce:!transition-none hidden sm:inline-flex lg:!px-3 lg:!text-[.6rem]">
-                    <i data-lucide="calendar-check" class="h-4 w-4"></i>نوبت‌دهی آنلاین
+                    ورود به فرم ادمین
                 </a>
-                <button id="burger" aria-label="منو" aria-expanded="false" aria-controls="nav"
+                
+                {{-- <button id="burger" class="hidden" aria-label="منو" aria-expanded="false" aria-controls="nav"
                     class="p-2 text-[#ee9b16] lg:hidden">
                     <i data-lucide="menu"></i>
-                </button>
-                 <button data-open="search" aria-label="جستجو" class="p-2 text-[#ee9b16]">
+                </button> --}}
+                <button data-open="search" aria-label="جستجو" class="p-2 text-[#ee9b16]">
                     <i data-lucide="search" class="h-5 w-5"></i>
                 </button>
+                <a href="{{ route('dashboard') }}"
+                    class="min-h-[2.75rem] !flex items-center justify-center lg:!hidden gap-2 rounded-full bg-gradient-to-b from-[#fbc047] to-[#ea9210] px-5 text-xs font-bold text-white btnShadow transition hover:brightness-105 lg:min-h-[1.8rem] motion-reduce:!transition-none sm:inline-flex lg:!px-3 lg:!text-[.6rem]">
+                    ورود به فرم ادمین
+                </a>
             </div>
+           
             
         </header>
